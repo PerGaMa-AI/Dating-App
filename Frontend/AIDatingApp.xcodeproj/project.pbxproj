@@ -7,23 +7,27 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		E563C9A62E4887E5002DA9D3 /* AIDatingAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9A52E4887E5002DA9D3 /* AIDatingAppApp.swift */; };
-		E563C9A82E4887E5002DA9D3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9A72E4887E5002DA9D3 /* ContentView.swift */; };
-		E563C9AA2E4887E5002DA9D3 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9A92E4887E5002DA9D3 /* Item.swift */; };
-		E563C9AC2E4887E7002DA9D3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E563C9AB2E4887E7002DA9D3 /* Assets.xcassets */; };
-		E563C9B02E4887E7002DA9D3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E563C9AF2E4887E7002DA9D3 /* Preview Assets.xcassets */; };
+		E507845E2E5DEFA300922E98 /* AIDatingAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507843C2E5DDFEE00922E98 /* AIDatingAppApp.swift */; };
+		E50784662E5E03A800922E98 /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507845A2E5DDFEE00922E98 /* OnboardingFlowView.swift */; };
+		E50784682E5E051000922E98 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507845D2E5DE4FA00922E98 /* OnboardingViewModel.swift */; };
+		E50784692E5E052700922E98 /* OnboardingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50784432E5DDFEE00922E98 /* OnboardingModels.swift */; };
+		E507846A2E5E07AF00922E98 /* OnboardingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507844B2E5DDFEE00922E98 /* OnboardingService.swift */; };
+		E507846B2E5E07BB00922E98 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507843E2E5DDFEE00922E98 /* AppConfig.swift */; };
+		E507846C2E5E07C500922E98 /* PhotoUploadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507844C2E5DDFEE00922E98 /* PhotoUploadService.swift */; };
+		E507846E2E5E10DF00922E98 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E507846D2E5E10DF00922E98 /* GoogleService-Info.plist */; };
+		E507846F2E5E8A4400922E98 /* LLMConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507843F2E5DDFEE00922E98 /* LLMConfig.swift */; };
+		E50784702E5E8A4A00922E98 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50784412E5DDFEE00922E98 /* ChatMessage.swift */; };
+		E50784712E5E8A5000922E98 /* Persona.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50784442E5DDFEE00922E98 /* Persona.swift */; };
+		E50784722E5E8A5500922E98 /* ChatAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50784482E5DDFEE00922E98 /* ChatAPI.swift */; };
+		E50784732E5E8A5900922E98 /* LLMProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50784492E5DDFEE00922E98 /* LLMProvider.swift */; };
+		E50784742E5E8A5D00922E98 /* MemoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507844A2E5DDFEE00922E98 /* MemoryStore.swift */; };
+		E50784752E5E8A6500922E98 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507844E2E5DDFEE00922E98 /* ChatViewModel.swift */; };
+		E50784762E5E8A6D00922E98 /* ChatListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50784502E5DDFEE00922E98 /* ChatListView.swift */; };
+		E50784772E5E8A7000922E98 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50784512E5DDFEE00922E98 /* ChatView.swift */; };
+		E51ED0312E5FFB9200737BB0 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = E51ED0302E5FFB9200737BB0 /* GoogleSignIn */; };
 		E563C9BA2E4887E7002DA9D3 /* AIDatingAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9B92E4887E7002DA9D3 /* AIDatingAppTests.swift */; };
 		E563C9C42E4887E7002DA9D3 /* AIDatingAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9C32E4887E7002DA9D3 /* AIDatingAppUITests.swift */; };
 		E563C9C62E4887E7002DA9D3 /* AIDatingAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9C52E4887E7002DA9D3 /* AIDatingAppUITestsLaunchTests.swift */; };
-		E563C9D32E4888D3002DA9D3 /* Persona.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9D22E4888D3002DA9D3 /* Persona.swift */; };
-		E563C9E42E488968002DA9D3 /* MemoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9E32E488968002DA9D3 /* MemoryStore.swift */; };
-		E563C9E62E48898E002DA9D3 /* LLMProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9E52E48898E002DA9D3 /* LLMProvider.swift */; };
-		E563C9E82E4889BA002DA9D3 /* ChatAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9E72E4889BA002DA9D3 /* ChatAPI.swift */; };
-		E563C9EA2E4889FF002DA9D3 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9E92E4889FF002DA9D3 /* ChatViewModel.swift */; };
-		E563C9EC2E488A1B002DA9D3 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9EB2E488A1B002DA9D3 /* ChatView.swift */; };
-		E563C9EE2E488D49002DA9D3 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9ED2E488D49002DA9D3 /* ChatMessage.swift */; };
-		E563C9F02E49D3FC002DA9D3 /* LLMConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9EF2E49D3FC002DA9D3 /* LLMConfig.swift */; };
-		E563C9F22E49D5C6002DA9D3 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E563C9F12E49D5C6002DA9D3 /* AppConfig.swift */; };
 		E58B2EAA2E4C9EDC00C0B14A /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = E58B2EA92E4C9EDC00C0B14A /* FirebaseAI */; };
 		E58B2EAC2E4C9EDC00C0B14A /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = E58B2EAB2E4C9EDC00C0B14A /* FirebaseAnalytics */; };
 		E58B2EAE2E4C9EDC00C0B14A /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = E58B2EAD2E4C9EDC00C0B14A /* FirebaseAnalyticsCore */; };
@@ -47,13 +51,6 @@
 		E58B2ED22E4C9EDC00C0B14A /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = E58B2ED12E4C9EDC00C0B14A /* FirebaseRemoteConfig */; };
 		E58B2ED42E4C9EDC00C0B14A /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = E58B2ED32E4C9EDC00C0B14A /* FirebaseStorage */; };
 		E58B2ED62E4C9EDC00C0B14A /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = E58B2ED52E4C9EDC00C0B14A /* FirebaseStorageCombine-Community */; };
-		E58B2ED82E4CA11200C0B14A /* OnboardingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58B2ED72E4CA10A00C0B14A /* OnboardingModels.swift */; };
-		E58B2EDA2E4CA13200C0B14A /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58B2ED92E4CA12C00C0B14A /* OnboardingFlowView.swift */; };
-		E58B2EDC2E4CA63B00C0B14A /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E58B2EDB2E4CA63B00C0B14A /* GoogleService-Info.plist */; };
-		E58B2EE02E4CC25100C0B14A /* OnboardingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58B2EDF2E4CC24800C0B14A /* OnboardingService.swift */; };
-		E58B2EE22E4CD4FE00C0B14A /* MainTabsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58B2EE12E4CD4F800C0B14A /* MainTabsView.swift */; };
-		E58B2EE42E4CD61800C0B14A /* RootGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58B2EE32E4CD61000C0B14A /* RootGateView.swift */; };
-		E58B2EE62E4CD97600C0B14A /* ChatListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58B2EE52E4CD96F00C0B14A /* ChatListView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -74,35 +71,71 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		E507843C2E5DDFEE00922E98 /* AIDatingAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIDatingAppApp.swift; sourceTree = "<group>"; };
+		E507843E2E5DDFEE00922E98 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		E507843F2E5DDFEE00922E98 /* LLMConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMConfig.swift; sourceTree = "<group>"; };
+		E50784412E5DDFEE00922E98 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		E50784422E5DDFEE00922E98 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		E50784432E5DDFEE00922E98 /* OnboardingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingModels.swift; sourceTree = "<group>"; };
+		E50784442E5DDFEE00922E98 /* Persona.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persona.swift; sourceTree = "<group>"; };
+		E50784462E5DDFEE00922E98 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E50784482E5DDFEE00922E98 /* ChatAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatAPI.swift; sourceTree = "<group>"; };
+		E50784492E5DDFEE00922E98 /* LLMProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMProvider.swift; sourceTree = "<group>"; };
+		E507844A2E5DDFEE00922E98 /* MemoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryStore.swift; sourceTree = "<group>"; };
+		E507844B2E5DDFEE00922E98 /* OnboardingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingService.swift; sourceTree = "<group>"; };
+		E507844C2E5DDFEE00922E98 /* PhotoUploadService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoUploadService.swift; sourceTree = "<group>"; };
+		E507844E2E5DDFEE00922E98 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		E50784502E5DDFEE00922E98 /* ChatListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatListView.swift; sourceTree = "<group>"; };
+		E50784512E5DDFEE00922E98 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		E50784562E5DDFEE00922E98 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E507845A2E5DDFEE00922E98 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		E507845D2E5DE4FA00922E98 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		E50784652E5DFBA700922E98 /* AIDatingApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AIDatingApp.entitlements; sourceTree = "<group>"; };
+		E507846D2E5E10DF00922E98 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		E563C9A22E4887E5002DA9D3 /* AIDatingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AIDatingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E563C9A52E4887E5002DA9D3 /* AIDatingAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIDatingAppApp.swift; sourceTree = "<group>"; };
-		E563C9A72E4887E5002DA9D3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		E563C9A92E4887E5002DA9D3 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
-		E563C9AB2E4887E7002DA9D3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		E563C9AD2E4887E7002DA9D3 /* AIDatingApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AIDatingApp.entitlements; sourceTree = "<group>"; };
-		E563C9AF2E4887E7002DA9D3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		E563C9B52E4887E7002DA9D3 /* AIDatingAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AIDatingAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E563C9B92E4887E7002DA9D3 /* AIDatingAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIDatingAppTests.swift; sourceTree = "<group>"; };
 		E563C9BF2E4887E7002DA9D3 /* AIDatingAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AIDatingAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E563C9C32E4887E7002DA9D3 /* AIDatingAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIDatingAppUITests.swift; sourceTree = "<group>"; };
 		E563C9C52E4887E7002DA9D3 /* AIDatingAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIDatingAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
-		E563C9D22E4888D3002DA9D3 /* Persona.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persona.swift; sourceTree = "<group>"; };
-		E563C9E32E488968002DA9D3 /* MemoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryStore.swift; sourceTree = "<group>"; };
-		E563C9E52E48898E002DA9D3 /* LLMProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMProvider.swift; sourceTree = "<group>"; };
-		E563C9E72E4889BA002DA9D3 /* ChatAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatAPI.swift; sourceTree = "<group>"; };
-		E563C9E92E4889FF002DA9D3 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
-		E563C9EB2E488A1B002DA9D3 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
-		E563C9ED2E488D49002DA9D3 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
-		E563C9EF2E49D3FC002DA9D3 /* LLMConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMConfig.swift; sourceTree = "<group>"; };
-		E563C9F12E49D5C6002DA9D3 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
-		E58B2ED72E4CA10A00C0B14A /* OnboardingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingModels.swift; sourceTree = "<group>"; };
-		E58B2ED92E4CA12C00C0B14A /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
-		E58B2EDB2E4CA63B00C0B14A /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		E58B2EDF2E4CC24800C0B14A /* OnboardingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingService.swift; sourceTree = "<group>"; };
-		E58B2EE12E4CD4F800C0B14A /* MainTabsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabsView.swift; sourceTree = "<group>"; };
-		E58B2EE32E4CD61000C0B14A /* RootGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootGateView.swift; sourceTree = "<group>"; };
-		E58B2EE52E4CD96F00C0B14A /* ChatListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E50784612E5DF8EC00922E98 /* Exceptions for "AppShell" folder in "AIDatingApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				MainTabsView.swift,
+				RootGateView.swift,
+			);
+			target = E563C9A12E4887E5002DA9D3 /* AIDatingApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E507845F2E5DF68F00922E98 /* AppShell */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E50784612E5DF8EC00922E98 /* Exceptions for "AppShell" folder in "AIDatingApp" target */,
+			);
+			path = AppShell;
+			sourceTree = "<group>";
+		};
+		E51ED0252E5F520600737BB0 /* Onboarding */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		E51ED0262E5F590300737BB0 /* Cloud */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Cloud;
+			sourceTree = "<group>";
+		};
+		E51ED02A2E5FF69F00737BB0 /* Auth */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Auth;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E563C99F2E4887E5002DA9D3 /* Frameworks */ = {
@@ -125,6 +158,7 @@
 				E58B2EB62E4C9EDC00C0B14A /* FirebaseAuth in Frameworks */,
 				E58B2EB42E4C9EDC00C0B14A /* FirebaseAppDistribution-Beta in Frameworks */,
 				E58B2EC82E4C9EDC00C0B14A /* FirebaseInAppMessaging-Beta in Frameworks */,
+				E51ED0312E5FFB9200737BB0 /* GoogleSignIn in Frameworks */,
 				E58B2EBC2E4C9EDC00C0B14A /* FirebaseCrashlytics in Frameworks */,
 				E58B2EBE2E4C9EDC00C0B14A /* FirebaseDatabase in Frameworks */,
 				E58B2ECC2E4C9EDC00C0B14A /* FirebaseMLModelDownloader in Frameworks */,
@@ -146,12 +180,124 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		E507843D2E5DDFEE00922E98 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E507843C2E5DDFEE00922E98 /* AIDatingAppApp.swift */,
+				E50784652E5DFBA700922E98 /* AIDatingApp.entitlements */,
+				E507846D2E5E10DF00922E98 /* GoogleService-Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E50784402E5DDFEE00922E98 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				E507843E2E5DDFEE00922E98 /* AppConfig.swift */,
+				E507843F2E5DDFEE00922E98 /* LLMConfig.swift */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		E50784452E5DDFEE00922E98 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E50784412E5DDFEE00922E98 /* ChatMessage.swift */,
+				E50784422E5DDFEE00922E98 /* Item.swift */,
+				E50784432E5DDFEE00922E98 /* OnboardingModels.swift */,
+				E50784442E5DDFEE00922E98 /* Persona.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E50784472E5DDFEE00922E98 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E50784462E5DDFEE00922E98 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E507844D2E5DDFEE00922E98 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E51ED02A2E5FF69F00737BB0 /* Auth */,
+				E51ED0262E5F590300737BB0 /* Cloud */,
+				E51ED0252E5F520600737BB0 /* Onboarding */,
+				E50784482E5DDFEE00922E98 /* ChatAPI.swift */,
+				E50784492E5DDFEE00922E98 /* LLMProvider.swift */,
+				E507844A2E5DDFEE00922E98 /* MemoryStore.swift */,
+				E507844B2E5DDFEE00922E98 /* OnboardingService.swift */,
+				E507844C2E5DDFEE00922E98 /* PhotoUploadService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E507844F2E5DDFEE00922E98 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E507845D2E5DE4FA00922E98 /* OnboardingViewModel.swift */,
+				E507844E2E5DDFEE00922E98 /* ChatViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		E50784522E5DDFEE00922E98 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				E50784502E5DDFEE00922E98 /* ChatListView.swift */,
+				E50784512E5DDFEE00922E98 /* ChatView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		E50784532E5DDFEE00922E98 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				E507845A2E5DDFEE00922E98 /* OnboardingFlowView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		E50784542E5DDFEE00922E98 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E507845F2E5DF68F00922E98 /* AppShell */,
+				E50784522E5DDFEE00922E98 /* Chat */,
+				E50784532E5DDFEE00922E98 /* Onboarding */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E507845C2E5DDFEE00922E98 /* AIDatingApp */ = {
+			isa = PBXGroup;
+			children = (
+				E507843D2E5DDFEE00922E98 /* App */,
+				E50784402E5DDFEE00922E98 /* Config */,
+				E50784452E5DDFEE00922E98 /* Models */,
+				E50784472E5DDFEE00922E98 /* Preview Content */,
+				E507844D2E5DDFEE00922E98 /* Services */,
+				E507844F2E5DDFEE00922E98 /* ViewModels */,
+				E50784542E5DDFEE00922E98 /* Views */,
+				E50784562E5DDFEE00922E98 /* Assets.xcassets */,
+			);
+			path = AIDatingApp;
+			sourceTree = "<group>";
+		};
+		E51ED02F2E5FFB9200737BB0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		E563C9992E4887E5002DA9D3 = {
 			isa = PBXGroup;
 			children = (
-				E563C9A42E4887E5002DA9D3 /* AIDatingApp */,
+				E507845C2E5DDFEE00922E98 /* AIDatingApp */,
 				E563C9B82E4887E7002DA9D3 /* AIDatingAppTests */,
 				E563C9C22E4887E7002DA9D3 /* AIDatingAppUITests */,
+				E51ED02F2E5FFB9200737BB0 /* Frameworks */,
 				E563C9A32E4887E5002DA9D3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -164,43 +310,6 @@
 				E563C9BF2E4887E7002DA9D3 /* AIDatingAppUITests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		E563C9A42E4887E5002DA9D3 /* AIDatingApp */ = {
-			isa = PBXGroup;
-			children = (
-				E563C9D22E4888D3002DA9D3 /* Persona.swift */,
-				E563C9E32E488968002DA9D3 /* MemoryStore.swift */,
-				E563C9E52E48898E002DA9D3 /* LLMProvider.swift */,
-				E563C9EF2E49D3FC002DA9D3 /* LLMConfig.swift */,
-				E563C9E72E4889BA002DA9D3 /* ChatAPI.swift */,
-				E563C9E92E4889FF002DA9D3 /* ChatViewModel.swift */,
-				E563C9EB2E488A1B002DA9D3 /* ChatView.swift */,
-				E58B2EE52E4CD96F00C0B14A /* ChatListView.swift */,
-				E563C9ED2E488D49002DA9D3 /* ChatMessage.swift */,
-				E563C9A52E4887E5002DA9D3 /* AIDatingAppApp.swift */,
-				E563C9F12E49D5C6002DA9D3 /* AppConfig.swift */,
-				E563C9A72E4887E5002DA9D3 /* ContentView.swift */,
-				E58B2ED72E4CA10A00C0B14A /* OnboardingModels.swift */,
-				E58B2ED92E4CA12C00C0B14A /* OnboardingFlowView.swift */,
-				E58B2EDF2E4CC24800C0B14A /* OnboardingService.swift */,
-				E563C9A92E4887E5002DA9D3 /* Item.swift */,
-				E58B2EE12E4CD4F800C0B14A /* MainTabsView.swift */,
-				E58B2EE32E4CD61000C0B14A /* RootGateView.swift */,
-				E563C9AB2E4887E7002DA9D3 /* Assets.xcassets */,
-				E563C9AD2E4887E7002DA9D3 /* AIDatingApp.entitlements */,
-				E58B2EDB2E4CA63B00C0B14A /* GoogleService-Info.plist */,
-				E563C9AE2E4887E7002DA9D3 /* Preview Content */,
-			);
-			path = AIDatingApp;
-			sourceTree = "<group>";
-		};
-		E563C9AE2E4887E7002DA9D3 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				E563C9AF2E4887E7002DA9D3 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 		E563C9B82E4887E7002DA9D3 /* AIDatingAppTests */ = {
@@ -233,7 +342,15 @@
 			);
 			buildRules = (
 			);
+			fileSystemSynchronizedGroups = (
+				E51ED0252E5F520600737BB0 /* Onboarding */,
+				E51ED0262E5F590300737BB0 /* Cloud */,
+				E51ED02A2E5FF69F00737BB0 /* Auth */,
+			);
 			name = AIDatingApp;
+			packageProductDependencies = (
+				E51ED0302E5FFB9200737BB0 /* GoogleSignIn */,
+			);
 			productName = AIDatingApp;
 			productReference = E563C9A22E4887E5002DA9D3 /* AIDatingApp.app */;
 			productType = "com.apple.product-type.application";
@@ -282,7 +399,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1540;
+				LastUpgradeCheck = 1640;
 				TargetAttributes = {
 					E563C9A12E4887E5002DA9D3 = {
 						CreatedOnToolsVersion = 15.4;
@@ -307,6 +424,7 @@
 			mainGroup = E563C9992E4887E5002DA9D3;
 			packageReferences = (
 				E563C9F32E4C8674002DA9D3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				E51ED02E2E5FFA3F00737BB0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
 			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = E563C9A32E4887E5002DA9D3 /* Products */;
@@ -324,9 +442,7 @@
 		E563C9A02E4887E5002DA9D3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
-				E563C9B02E4887E7002DA9D3 /* Preview Assets.xcassets in Resources */,
-				E563C9AC2E4887E7002DA9D3 /* Assets.xcassets in Resources */,
-				E58B2EDC2E4CA63B00C0B14A /* GoogleService-Info.plist in Resources */,
+				E507846E2E5E10DF00922E98 /* GoogleService-Info.plist in Resources */,
 			);
 		};
 		E563C9B32E4887E7002DA9D3 /* Resources */ = {
@@ -345,24 +461,22 @@
 		E563C99E2E4887E5002DA9D3 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
-				E563C9E62E48898E002DA9D3 /* LLMProvider.swift in Sources */,
-				E563C9D32E4888D3002DA9D3 /* Persona.swift in Sources */,
-				E563C9EA2E4889FF002DA9D3 /* ChatViewModel.swift in Sources */,
-				E563C9EE2E488D49002DA9D3 /* ChatMessage.swift in Sources */,
-				E58B2EE62E4CD97600C0B14A /* ChatListView.swift in Sources */,
-				E563C9A82E4887E5002DA9D3 /* ContentView.swift in Sources */,
-				E58B2ED82E4CA11200C0B14A /* OnboardingModels.swift in Sources */,
-				E563C9EC2E488A1B002DA9D3 /* ChatView.swift in Sources */,
-				E58B2EE22E4CD4FE00C0B14A /* MainTabsView.swift in Sources */,
-				E563C9F02E49D3FC002DA9D3 /* LLMConfig.swift in Sources */,
-				E563C9AA2E4887E5002DA9D3 /* Item.swift in Sources */,
-				E58B2EE02E4CC25100C0B14A /* OnboardingService.swift in Sources */,
-				E58B2EE42E4CD61800C0B14A /* RootGateView.swift in Sources */,
-				E58B2EDA2E4CA13200C0B14A /* OnboardingFlowView.swift in Sources */,
-				E563C9A62E4887E5002DA9D3 /* AIDatingAppApp.swift in Sources */,
-				E563C9F22E49D5C6002DA9D3 /* AppConfig.swift in Sources */,
-				E563C9E82E4889BA002DA9D3 /* ChatAPI.swift in Sources */,
-				E563C9E42E488968002DA9D3 /* MemoryStore.swift in Sources */,
+				E50784712E5E8A5000922E98 /* Persona.swift in Sources */,
+				E50784692E5E052700922E98 /* OnboardingModels.swift in Sources */,
+				E507846B2E5E07BB00922E98 /* AppConfig.swift in Sources */,
+				E507846A2E5E07AF00922E98 /* OnboardingService.swift in Sources */,
+				E50784772E5E8A7000922E98 /* ChatView.swift in Sources */,
+				E50784732E5E8A5900922E98 /* LLMProvider.swift in Sources */,
+				E50784722E5E8A5500922E98 /* ChatAPI.swift in Sources */,
+				E507846C2E5E07C500922E98 /* PhotoUploadService.swift in Sources */,
+				E50784682E5E051000922E98 /* OnboardingViewModel.swift in Sources */,
+				E50784702E5E8A4A00922E98 /* ChatMessage.swift in Sources */,
+				E507846F2E5E8A4400922E98 /* LLMConfig.swift in Sources */,
+				E50784752E5E8A6500922E98 /* ChatViewModel.swift in Sources */,
+				E50784662E5E03A800922E98 /* OnboardingFlowView.swift in Sources */,
+				E507845E2E5DEFA300922E98 /* AIDatingAppApp.swift in Sources */,
+				E50784742E5E8A5D00922E98 /* MemoryStore.swift in Sources */,
+				E50784762E5E8A6D00922E98 /* ChatListView.swift in Sources */,
 			);
 		};
 		E563C9B12E4887E7002DA9D3 /* Sources */ = {
@@ -428,6 +542,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -489,6 +604,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -513,9 +629,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = AIDatingApp/AIDatingApp.entitlements;
+				CODE_SIGN_ENTITLEMENTS = AIDatingApp/App/AIDatingApp.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=*]" = AIDatingApp/App/AIDatingApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"AIDatingApp/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -525,6 +643,7 @@
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -550,9 +669,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = AIDatingApp/AIDatingApp.entitlements;
+				CODE_SIGN_ENTITLEMENTS = AIDatingApp/App/AIDatingApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"AIDatingApp/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -562,6 +682,7 @@
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -585,10 +706,10 @@
 		E563C9CD2E4887E7002DA9D3 /* Debug configuration for PBXNativeTarget "AIDatingAppTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				MACOSX_DEPLOYMENT_TARGET = 14.1;
@@ -607,10 +728,10 @@
 		E563C9CE2E4887E7002DA9D3 /* Release configuration for PBXNativeTarget "AIDatingAppTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				MACOSX_DEPLOYMENT_TARGET = 14.1;
@@ -629,9 +750,9 @@
 		E563C9D02E4887E7002DA9D3 /* Debug configuration for PBXNativeTarget "AIDatingAppUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				MACOSX_DEPLOYMENT_TARGET = 14.1;
@@ -650,9 +771,9 @@
 		E563C9D12E4887E7002DA9D3 /* Release configuration for PBXNativeTarget "AIDatingAppUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
 				MACOSX_DEPLOYMENT_TARGET = 14.1;
@@ -706,6 +827,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		E51ED02E2E5FFA3F00737BB0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
 		E563C9F32E4C8674002DA9D3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
@@ -717,6 +846,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		E51ED0302E5FFB9200737BB0 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E51ED02E2E5FFA3F00737BB0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
 		E58B2EA92E4C9EDC00C0B14A /* FirebaseAI */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = E563C9F32E4C8674002DA9D3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
