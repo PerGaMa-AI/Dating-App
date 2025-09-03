@@ -1,3 +1,4 @@
+//
 //  OnboardingFlowView.swift
 //  AIDatingApp
 //
@@ -214,8 +215,14 @@ struct StepRenderer: View {
           UploadStepView(maxSelection: maxSel) { images in
             Task {
               do {
-                let bucket = step.config?.bucket ?? AppConfig.storageBucket
-                let uploader = PhotoUploadService(bucketURL: bucket)
+                // ✅ 修正這裡：不再用 bucketURL:，改為 storageBucket: 或預設 init
+                let rawBucket = (step.config?.bucket ?? AppConfig.storageBucket)
+                  .trimmingCharacters(in: .whitespacesAndNewlines)
+
+                let uploader: PhotoUploadService =
+                  rawBucket.isEmpty ? PhotoUploadService()
+                                    : PhotoUploadService(storageBucket: rawBucket)
+
                 let refs = try await uploader.upload(images: images, orderStart: 0)
 
                 let encoded: [[String: Any]] = refs.map { r in
