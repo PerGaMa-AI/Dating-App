@@ -1,8 +1,43 @@
+
+
+
+
 # macOS
 .DS_Store
 
-# Xcode user-specific
+# Xcode derived & user data
+DerivedData/
+build/
 *.xcuserstate
+*.xcuserdatad/
+*.xcscmblueprint
 xcuserdata/
+
+# Workspaces & project settings
 project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+*.xcodeproj/xcuserdata/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# Firebase / Secrets (不要上傳真的金鑰)
 Frontend/AIDatingApp/App/GoogleService-Info.plist
+**/GoogleService-Info.plist
+
+
+
+
+
+
+
